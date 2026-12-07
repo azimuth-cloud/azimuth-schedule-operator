@@ -24,13 +24,13 @@ dependencies = [
 dev = [
     "black>=26.10.1",
     "codespell>=2.4.3",
-    "coverage>=7.17.4",
+    "coverage>=7.18.0",
     "freezegun>=1.5.5",
     "oslotest>=6.2.0",
     "ruff>=0.17.6",
     "stestr>=4.2.1",
-    "tox>=4.67.15",
-    "tox-uv>=1.37.9",
+    "tox>=4.67.17",
+    "tox-uv>=1.37.10",
 ]
 
 [tool.uv]
