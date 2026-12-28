@@ -27,10 +27,10 @@ dev = [
     "coverage>=7.18.0",
     "freezegun>=1.5.5",
     "oslotest>=6.2.0",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
     "stestr>=4.2.1",
-    "tox>=4.68.4",
-    "tox-uv>=1.39.0",
+    "tox>=4.71.1",
+    "tox-uv>=1.40.1",
 ]
 
 [tool.uv]
